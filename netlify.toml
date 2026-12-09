@@ -1,0 +1,4 @@
+# NPS Studios site: plain HTML, no build step.
+[build]
+  publish = "."
+  command = ""
