@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NPS Studios</title>
+<meta name="claude:search" content="Homepage for NPS Studios, a UK AI content studio. Shows its YouTube channels as frames on a film strip, the latest dog comedy shorts, a custom dog video service and a contact form. Dark charcoal design with blue buttons, like a studio showreel.">
+<meta name="description" content="NPS Studios makes AI-powered video: dog comedy shorts, stand-up and tech explainers. Get your own dog starring in a video.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a confident small studio's showreel
+   IDEA a strip of 35mm film running through the page, each frame a channel
+   PICTURE the film strip: three illustrated frames (dog, mic, chip) with sprocket holes
+   COLOUR Clipmaker's own: charcoal #14161a ground, panels #1c1f26, ink #e7e9ee, blue #3c7dff accent, gold #f0d48a highlight
+   TYPE Archivo expanded 800 for display + Inter
+   LAYOUT laptop: title across the top, strip full-bleed beneath; phone: title, strip scrolls sideways */
+:root{color-scheme:dark;--bg:#14161a;--ink:#e7e9ee;--mute:#9aa3b2;--line:#2c313a;--panel:#1c1f26;--coral:#3c7dff;--sky:#8eb4ff;--gold:#f0d48a;--film:#0c0d10}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;font-stretch:112%;font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;padding:16px max(5vw,16px);border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-stretch:112%;font-size:20px;text-decoration:none}
+.logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:8px;background:linear-gradient(115deg,#3c7dff,#6b5cff);color:#fff;font-size:14px}
+.nav nav{display:flex;flex-wrap:wrap;gap:4px 20px}
+.nav nav a{text-decoration:none;padding:10px 0;font-weight:600}
+.nav nav a:hover{color:var(--sky)}
+.cta{display:inline-block;background:linear-gradient(115deg,#3c7dff,#6b5cff);color:#fff;text-decoration:none;font-weight:600;padding:12px 18px;border-radius:999px}
+.cta:hover{filter:brightness(1.08)}
+</style>
+<header class="nav">
+  <a class="logo" href="#top"><b>NPS</b>NPS Studios</a>
+  <nav><a href="#channels">Channels</a><a href="#latest">Latest</a><a href="#dogs">Your dog on screen</a><a href="#contact">Contact</a></nav>
+</header>
+
+<style>
+.hero{display:grid;gap:28px}
+.hero h1{font-size:clamp(36px,6vw,64px);max-width:16ch;text-wrap:balance}
+.hero p{font-size:18px;max-width:58ch;color:var(--mute);margin:0}
+.hero .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.ghost{display:inline-block;text-decoration:none;font-weight:600;padding:12px 18px;border-radius:999px;border:1px solid #343a44;background:#1c1f26}
+.strip{background:var(--film);padding:22px 0;overflow-x:auto;scroll-snap-type:x mandatory;position:relative}
+.strip .reel{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(280px,1fr);gap:18px;padding:0 max(5vw,16px);min-width:min-content;width:100%}
+.holes{height:14px;background:repeating-linear-gradient(90deg,transparent 0 14px,#f3f3f1 14px 30px,transparent 30px 44px);opacity:.85;border-radius:3px;margin:0 max(5vw,16px)}
+.frame{scroll-snap-align:start;border-radius:12px;overflow:hidden;background:#181b20;border:1px solid #2c313a;color:#fff;text-decoration:none;display:grid;grid-template-rows:auto 1fr;margin:14px 0;transition:transform .25s}
+.frame:hover{transform:translateY(-4px)}
+.frame svg{display:block;width:100%;height:auto;aspect-ratio:16/10}
+.frame div{padding:14px 16px 16px}
+.frame h3{font-size:22px}
+.frame p{margin:6px 0 0;color:#cfcfca;font-size:15px}
+.frame span{display:inline-block;margin-top:10px;font-weight:600;color:var(--sky)}
+</style>
+<section class="band wrap hero" id="top">
+  <h1>AI video with real comic timing.</h1>
+  <p>NPS Studios is a small UK studio making AI-powered shorts: two Frenchies with big personalities, stand-up comics who don't exist, and plain-English tech explainers. Same pipeline, different stages.</p>
+  <div class="row"><a class="cta" href="dogs/">Put your dog in a video</a><a class="ghost" href="#channels">See the channels</a></div>
+</section>
+<section class="strip" id="channels" aria-label="Channels">
+  <div class="holes"></div>
+  <div class="reel">
+    <a class="frame" href="https://www.youtube.com/@nelliewillow-nps">
+      <svg viewBox="0 0 320 200" aria-hidden="true"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd23f"/><stop offset="1" stop-color="#ff9f1c"/></linearGradient></defs><rect width="320" height="200" fill="url(#g1)"/><rect y="150" width="320" height="50" fill="#e07b00"/><ellipse cx="160" cy="166" rx="86" ry="10" fill="#000" opacity=".18"/><g transform="translate(96 62)"><ellipse cx="64" cy="70" rx="56" ry="38" fill="#2b2b2e"/><ellipse cx="64" cy="78" rx="30" ry="24" fill="#f1e6d8"/><circle cx="64" cy="36" r="36" fill="#2b2b2e"/><path d="M34 14 22-18 52 6Z" fill="#2b2b2e"/><path d="M94 14 106-18 76 6Z" fill="#2b2b2e"/><path d="M37 8 27-10 48 6Z" fill="#e7a3a3"/><path d="M91 8 101-10 80 6Z" fill="#e7a3a3"/><ellipse cx="64" cy="48" rx="18" ry="13" fill="#f1e6d8"/><circle cx="50" cy="32" r="6" fill="#fff"/><circle cx="78" cy="32" r="6" fill="#fff"/><circle cx="51" cy="33" r="3.4" fill="#111"/><circle cx="79" cy="33" r="3.4" fill="#111"/><ellipse cx="64" cy="44" rx="7" ry="5" fill="#111"/></g></svg>
+      <div><h3>Willow &amp; Nellie</h3><p>Two Frenchies, daily chaos. Over 200,000 views across 27 shorts.</p><span>Watch on YouTube</span></div>
+    </a>
+    <a class="frame" href="https://www.youtube.com/@NPSComedyStandup">
+      <svg viewBox="0 0 320 200" aria-hidden="true"><defs><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b0f1a"/><stop offset="1" stop-color="#2a0509"/></linearGradient><radialGradient id="sp" cx=".5" cy=".2" r=".7"><stop offset="0" stop-color="#ffe7b0" stop-opacity=".7"/><stop offset="1" stop-color="#ffe7b0" stop-opacity="0"/></radialGradient></defs><rect width="320" height="200" fill="url(#g2)"/><g fill="#5a0c16">
+      <rect x="20" width="14" height="200"/><rect x="60" width="14" height="200"/><rect x="100" width="14" height="200"/><rect x="206" width="14" height="200"/><rect x="246" width="14" height="200"/><rect x="286" width="14" height="200"/></g><rect width="320" height="200" fill="url(#sp)"/><g fill="#ffd27a"><circle cx="70" cy="30" r="4"/><circle cx="100" cy="30" r="4"/><circle cx="130" cy="30" r="4"/><circle cx="160" cy="30" r="4"/><circle cx="190" cy="30" r="4"/><circle cx="220" cy="30" r="4"/><circle cx="250" cy="30" r="4"/></g><rect x="157" y="92" width="6" height="92" fill="#111"/><rect x="145" y="182" width="30" height="5" rx="2" fill="#111"/><rect x="150" y="66" width="20" height="34" rx="10" fill="#1d1d1f"/><rect x="153" y="70" width="14" height="22" rx="7" fill="#3a3a3d"/><ellipse cx="160" cy="194" rx="70" ry="5" fill="#000" opacity=".35"/></svg>
+      <div><h3>NPS Comedy</h3><p>AI stand-up comedians with their own voices, looks and running gags.</p><span>Watch on YouTube</span></div>
+    </a>
+    <a class="frame" href="#contact">
+      <svg viewBox="0 0 320 200" aria-hidden="true"><rect width="320" height="200" fill="#0d2a4a"/><g stroke="#3aa0ff" stroke-width="3" fill="none" opacity=".55"><path d="M0 60h70v40h60"/><path d="M320 140h-70v-40h-60"/><path d="M60 200v-50h50"/><path d="M260 0v50h-50"/></g><rect x="110" y="50" width="100" height="100" rx="12" fill="#163d66" stroke="#3aa0ff" stroke-width="3"/><rect x="132" y="72" width="56" height="56" rx="6" fill="#3aa0ff"/><g fill="#9fd2ff"><rect x="122" y="40" width="6" height="12"/><rect x="146" y="40" width="6" height="12"/><rect x="170" y="40" width="6" height="12"/><rect x="194" y="40" width="6" height="12"/><rect x="122" y="148" width="6" height="12"/><rect x="146" y="148" width="6" height="12"/><rect x="170" y="148" width="6" height="12"/><rect x="194" y="148" width="6" height="12"/></g><circle cx="160" cy="100" r="9" fill="#0d2a4a"/></svg>
+      <div><h3>AI &amp; Future Tech</h3><p>How the new AI tools actually work, drawn out step by step.</p><span>Coming to the site soon</span></div>
+    </a>
+  </div>
+  <div class="holes"></div>
+</section>
+
+<style>
+.latest h2,.dogs h2,.contact h2{font-size:clamp(30px,4vw,44px)}
+.latest .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;margin-bottom:22px}
+.latest .head p{margin:6px 0 0;color:var(--mute)}
+.shorts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,170px),1fr));gap:16px}
+.short{text-decoration:none;display:grid;gap:8px}
+.thumb{position:relative;aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:linear-gradient(160deg,#232730,#3c7dff)}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.thumb::after{content:"";position:absolute;left:50%;top:50%;width:48px;height:48px;margin:-24px;border-radius:50%;background:rgba(0,0,0,.55) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7v10l8-5z' fill='white'/%3E%3C/svg%3E") center/24px no-repeat}
+.short b{font-weight:600;font-size:15px;line-height:1.3}
+.short small{color:var(--mute);font-size:13px}
+</style>
+<section class="band wrap latest" id="latest">
+  <div class="head"><div><h2>Most-watched shorts</h2><p>From Willow &amp; Nellie on YouTube.</p></div><a class="ghost" href="https://www.youtube.com/@nelliewillow-nps/shorts">All shorts</a></div>
+  <div class="shorts" id="shorts"></div>
+</section>
+
+<style>
+.dogs{background:#1c1f26;color:var(--ink);border-block:1px solid var(--line)}
+.dogs .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.dogs p{font-size:18px;margin:14px 0 22px;max-width:52ch}
+.dogs ol{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.dogs li{background:#232730;border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;color:var(--ink)}
+.dogs li i{font-style:normal;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--gold);color:#14161a;font-weight:800}
+.dogs h2 em{font-style:normal;color:var(--gold)}
+@media(max-width:760px){.dogs .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band dogs" id="dogs">
+  <div class="in">
+    <div>
+      <h2>Your dog, <em>starring</em> in their own short.</h2>
+      <p>Send a few photos of your dog and tell us what they're like. We'll turn them into a short comedy clip in the same style as Willow &amp; Nellie, ready to share.</p>
+      <a class="cta" href="dogs/">See examples and order</a>
+    </div>
+    <ol>
+      <li><i>1</i><span><b>Upload 3 to 6 photos</b><br>Face on, side on and full body work best.</span></li>
+      <li><i>2</i><span><b>Tell us the idea</b><br>Their quirks, a story, or let us write the joke.</span></li>
+      <li><i>3</i><span><b>Get your video</b><br>We confirm the details and price, then send the finished clip.</span></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.contact .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px)}
+.contact p{color:var(--mute);max-width:46ch}
+form{display:grid;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,28px)}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font:16px/1.4 Inter,system-ui,sans-serif;padding:12px 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:3px solid color-mix(in srgb,var(--coral) 40%,transparent);border-color:var(--coral)}
+button{font:600 16px Inter,system-ui,sans-serif;border:0;border-radius:999px;padding:14px 22px;background:linear-gradient(115deg,#3c7dff,#6b5cff);color:#fff;cursor:pointer;justify-self:start;min-height:44px}
+.done{display:none;padding:14px 16px;border-radius:10px;background:#1e2a44}
+.hp{position:absolute;left:-9999px}
+@media(max-width:760px){.contact .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contact">
+  <div class="in">
+    <div>
+      <h2>Work with NPS Studios</h2>
+      <p>Custom videos, channel ideas, or something we haven't thought of yet. Send a message and we'll get back to you.</p>
+      <p>App design and website work are on the way as NPS Studios grows.</p>
+    </div>
+    <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="contact-form">
+      <input type="hidden" name="form-name" value="contact">
+      <p class="hp"><label>Leave empty <input name="bot-field"></label></p>
+      <label>Your name<input id="c-name" name="name" required autocomplete="name"></label>
+      <label>Email<input id="c-email" name="email" type="email" required autocomplete="email"></label>
+      <label>What's it about?<select id="c-topic" name="topic"><option>A custom video</option><option>Working together</option><option>Something else</option></select></label>
+      <label>Message<textarea id="c-msg" name="message" rows="5" required></textarea></label>
+      <button type="submit">Send message</button>
+      <div class="done" id="c-done" role="status"></div>
+    </form>
+  </div>
+</section>
+
+<style>
+footer{background:var(--film);color:var(--mute);border-top:1px solid var(--line);padding:28px max(5vw,16px);display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;font-size:14px}
+footer a{text-decoration:none}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 20px}
+</style>
+<footer>
+  <span>© <span id="yr"></span> NPS Studios · npsstudios.co.uk</span>
+  <nav><a href="https://www.youtube.com/@nelliewillow-nps">Willow &amp; Nellie</a><a href="https://www.youtube.com/@NPSComedyStandup">NPS Comedy</a><a href="dogs/">Dog videos</a></nav>
+</footer>
+
+<script>
+{
+  const shorts = [
+    ["wj9Yno_kSwY","Frenchie vs the treadmill","40k views"],
+    ["Qi2rz0mUUjI","The dinner time happy dance","37k views"],
+    ["NiF4eNlWKBE","Helping with the Christmas wrapping","35k views"],
+    ["myoQoboq5WQ","Sharing is caring","35k views"],
+    ["Mp9psJvWGTs","Who is THAT in the mirror?","21k views"],
+    ["RN-V8BqtlOA","Just got groomed yesterday","12k views"]
+  ];
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  document.getElementById("shorts").innerHTML = shorts.map(([id,t,v]) =>
+    `<a class="short" href="https://www.youtube.com/shorts/${esc(id)}"><span class="thumb"><img src="https://i.ytimg.com/vi/${esc(id)}/oar2.jpg" alt="" loading="lazy" onerror="this.remove()"></span><b>${esc(t)}</b><small>${esc(v)}</small></a>`).join("");
+  document.getElementById("yr").textContent = new Date().getFullYear();
+  const f = document.getElementById("contact-form"), done = document.getElementById("c-done");
+  f.addEventListener("submit", async e => {
+    e.preventDefault();
+    const live = /npsstudios\.co\.uk|netlify\.app/.test(location.hostname);
+    if (!live) { done.textContent = "Preview only: on npsstudios.co.uk this message goes straight to your inbox."; done.style.display = "block"; return; }
+    try {
+      const r = await fetch("/", {method:"POST", headers:{"Content-Type":"application/x-www-form-urlencoded"}, body:new URLSearchParams(new FormData(f)).toString()});
+      if (!r.ok) throw new Error(r.status);
+      f.reset(); done.textContent = "Thanks, your message is on its way. We'll reply by email."; done.style.display = "block";
+    } catch (err) { done.textContent = "That didn't send. Please try again in a minute."; done.style.display = "block"; }
+  });
+}
+</script>
+</body>
+</html>
